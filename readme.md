@@ -8,6 +8,7 @@ Name | Features | Conditions
 [Braintree] | Credit cards, PayPal, coinbase | 2.9% + 0.30€ from 50 000€
 [Dwolla] | ? | Free until 10 000€ / month
 [Checkout] | Credit cards, local payment solutions | 1.5% + 0.15€
+[IMBA Wallet] | Virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards (Ed25519 API & MIT MCP) | Prepaid spend-only, no monthly subscription
 [Mangopay] | Credit cards, direct transfer | 1.8% + 0.18€
 [PaymentSpring] | Credit cards | 2.89% + 0.30€
 [PaymentWall] | Sell digital products, 140+ Payment providers (no PayPal) | 2.7% + 0.30€
@@ -21,6 +22,7 @@ Name | Features | Conditions
 [Braintree]: https://braintreepayments.com
 [Dwolla]: https://dwolla.com
 [Checkout]: https://checkout.com
+[IMBA Wallet]: https://api-docs.imbawallet.com/agent
 [Mangopay]: https://mangopay.com
 [PaymentSpring]: https://paymentspring.com
 [PaymentWall]: https://paymentwall.com
