@@ -71,10 +71,12 @@ Name | Features | Conditions
 [JavaScript Buy SDK] - Lightweight library to build e-commerce into any website.
 [Minicart] - Improve PayPal shopping cart integration
 [ShopSavvy Data API] - Product pricing and availability data across 70K retailers via REST API.
+[TareLedger] - Browser-local EU packaging EPR (Germany LUCID, France CITEO, EU PPWR) weight checker for Shopify & WooCommerce order CSVs.
 
 [Minicart]: https://github.com/jeffharrell/minicart
 [JavaScript Buy SDK]: https://github.com/Shopify/js-buy-sdk
 [ShopSavvy Data API]: https://shopsavvy.com/data
+[TareLedger]: https://tareledger.crisplo.com
 
 
 ## CMS
